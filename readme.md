@@ -21,13 +21,13 @@
 ---
 About me</h2>
 
-Hi, I’m Prachet — a CSE student focused on AI & Data Science, a developer, and a badminton player.
+Hi, I’m Prachet a CSE student focused on AI & Data Science, a developer.
 
 I enjoy turning ideas into practical digital products, especially where technology, AI, and thoughtful UI/UX come together. I work with technologies like Java, C/C++, Python, JavaScript, React, and SQL, and I’m constantly exploring new ways to build better systems and experiences.
 
 Beyond coding, I’m passionate about badminton, which has taught me discipline, consistency, and the importance of continuous improvement.
 
-I like working on projects that go beyond simply “making something work” — I care about how it works, how it looks, and how people experience it.
+I like working on projects that go beyond simply “making something work”  I care about how it works, how it looks, and how people experience it.
 
 Currently: Learning, building, experimenting, and turning ideas into real projects. 🚀
 
